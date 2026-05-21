@@ -1,0 +1,163 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    background-color: lightskyblue;
+}
+
+hr {
+    width: 500px;
+}
+
+#board {
+    width: 504px;
+    height: 504px;
+    background-color: white;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    position: relative;
+}
+
+#help {
+    width: 200px;
+    height: 400px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    position: relative;
+    left: 400px;
+    bottom: 504px;
+    background-color: rgb(255, 209, 223);
+    text-align: center;
+}
+
+#instructions {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto;
+    position: relative;
+    left: -400px;
+    bottom: 920px;
+    background-color: rgb(255, 209, 223);
+    text-align: center;
+}
+
+.helpContent {
+    color: white;
+    width: 100px;
+    height: 30px;
+    border: 2px solid black;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(228, 174, 108);
+    transition: width 0.1s, height 0.1s;
+}
+
+.helpContent:hover {
+    background-color: black;
+    width: 105px;
+    height: 35px;
+}
+
+#timer {
+    top: 10px;
+    position: absolute;
+    left: 48px;
+    color: white;
+    width: 100px;
+    height: 30px;
+    border: 2px solid black;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(228, 174, 108);
+    transition: width 0.1s, height 0.1s;
+    color: black;
+    border-radius: 15px;
+}
+
+#reset {
+    top: 70px;
+}
+
+#hint {
+    top: 55px;
+}
+
+#checkCell {
+    top: 40px;
+}
+
+#checkBlock {
+    top: 25px;
+}
+
+#checkPuzzle {
+    top: 10px;
+}
+
+#submitPuzzle {
+    top: 10px;
+    border-radius: 15px;
+}
+
+#digits {
+    width: 450px;
+    height: 50px;
+    background-color: lightslategray;
+
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    position: absolute;
+    top: 524px;
+    left: 27px;
+}
+
+.tile {
+    width: 54px;
+    height: 54px;
+    border: 1px solid rgb(227, 223, 197);
+
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.number {
+    width: 44px;
+    height: 44px;
+    border: 1px solid black;
+    margin: 2px;
+
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.number-selected {
+    background-color: lightgray;
+}
+
+.tile-start {
+    background-color: whitesmoke;
+}
+
+.horizontal-line {
+    border-bottom: 1px solid black;
+}
+
+.vertical-line {
+    border-right: 1px solid black;
+    color: light
+}
